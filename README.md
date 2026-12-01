@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 11:30 | 2026-W49 | #7 [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)<br><sub>Chrome DevTools for coding agents</sub> | 59,988 | +1,006 | TypeScript | [sfign/chrome-devtools-mcp](https://github.com/sfign/chrome-devtools-mcp) |
 | 2026-11-30 11:10 | 2026-W49 | #3 [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)<br><sub>Keep your coding agent up to date with the latest web best practices</sub> | 11,798 | +1,662 | TypeScript | [sfign/modern-web-guidance-src](https://github.com/sfign/modern-web-guidance-src) |
 | 2026-11-28 21:20 | 2026-W48 | #4 [n8n-io/nod](https://github.com/n8n-io/nod)<br><sub>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on…</sub> | 4,597 | +1,424 | TypeScript | [sfign/nod](https://github.com/sfign/nod) |
 | 2026-11-27 15:40 | 2026-W48 | #10 [meta/astryx](https://github.com/meta/astryx)<br><sub>An open source design system that's fully customizable and agent ready</sub> | 33,421 | +2,519 | TypeScript | [sfign/astryx](https://github.com/sfign/astryx) |
