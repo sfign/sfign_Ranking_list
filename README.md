@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 10:50 | 2026-W50 | #7 [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)<br><sub>Bitcoin Core integration/staging tree</sub> | 92,326 | +1,566 | C++ | [sfign/bitcoin](https://github.com/sfign/bitcoin) |
 | 2026-12-10 12:20 | 2026-W50 | #3 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 15,094 | +4,609 | Rust | [sfign/magnitude](https://github.com/sfign/magnitude) |
 | 2026-12-09 19:30 | 2026-W50 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | 21,895 | +5,688 | TypeScript | [sfign/openui](https://github.com/sfign/openui) |
 | 2026-12-03 16:00 | 2026-W49 | #5 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 57,960 | +1,678 | Go | [sfign/open-code-review](https://github.com/sfign/open-code-review) |
