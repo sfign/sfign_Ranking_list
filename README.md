@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 09:10 | 2026-W51 | #2 [RinDig/icm-architect](https://github.com/RinDig/icm-architect)<br><sub>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architectu…</sub> | 12,005 | +5,251 | Python | [sfign/icm-architect](https://github.com/sfign/icm-architect) |
 | 2026-12-12 10:30 | 2026-W50 | #10 [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE…</sub> | 23,108 | +3,346 | Python | [sfign/LangBot](https://github.com/sfign/LangBot) |
 | 2026-12-11 10:50 | 2026-W50 | #7 [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)<br><sub>Bitcoin Core integration/staging tree</sub> | 92,326 | +1,566 | C++ | [sfign/bitcoin](https://github.com/sfign/bitcoin) |
 | 2026-12-10 12:20 | 2026-W50 | #3 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 15,094 | +4,609 | Rust | [sfign/magnitude](https://github.com/sfign/magnitude) |
