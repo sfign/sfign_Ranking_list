@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 21:10 | 2026-W51 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | 20,825 | +9,188 | Python | [sfign/Decepticon](https://github.com/sfign/Decepticon) |
 | 2026-12-16 10:20 | 2026-W51 | #9 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 7,439 | +2,937 | C++ | [sfign/basalt](https://github.com/sfign/basalt) |
 | 2026-12-15 21:30 | 2026-W51 | #8 [stablyai/orca](https://github.com/stablyai/orca)<br><sub>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available…</sub> | 184,970 | +20,076 | TypeScript | [sfign/orca](https://github.com/sfign/orca) |
 | 2026-12-14 09:10 | 2026-W51 | #2 [RinDig/icm-architect](https://github.com/RinDig/icm-architect)<br><sub>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architectu…</sub> | 12,005 | +5,251 | Python | [sfign/icm-architect](https://github.com/sfign/icm-architect) |
