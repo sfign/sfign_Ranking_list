@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 14:20 | 2026-W52 | #3 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)<br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub> | 74,532 | +4,495 | HTML | [sfign/claude-code-best-practice](https://github.com/sfign/claude-code-best-practice) |
 | 2026-12-20 21:10 | 2026-W51 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | 20,825 | +9,188 | Python | [sfign/Decepticon](https://github.com/sfign/Decepticon) |
 | 2026-12-16 10:20 | 2026-W51 | #9 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 7,439 | +2,937 | C++ | [sfign/basalt](https://github.com/sfign/basalt) |
 | 2026-12-15 21:30 | 2026-W51 | #8 [stablyai/orca](https://github.com/stablyai/orca)<br><sub>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available…</sub> | 184,970 | +20,076 | TypeScript | [sfign/orca](https://github.com/sfign/orca) |
