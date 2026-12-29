@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 16:50 | 2026-W53 | #5 [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)<br><sub>A high-performance distributed file system designed to address the challenges of AI training and inference wo…</sub> | 13,073 | +1,672 | C++ | [sfign/3FS](https://github.com/sfign/3FS) |
 | 2026-12-27 19:50 | 2026-W52 | #10 [mlflow/mlflow](https://github.com/mlflow/mlflow)<br><sub>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to…</sub> | 30,577 | +1,207 | Python | [sfign/mlflow](https://github.com/sfign/mlflow) |
 | 2026-12-24 15:30 | 2026-W52 | #2 [openai/plugins](https://github.com/openai/plugins)<br><sub>OpenAI Plugins</sub> | 12,989 | +3,459 | JavaScript | [sfign/plugins](https://github.com/sfign/plugins) |
 | 2026-12-22 08:50 | 2026-W52 | #4 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)<br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub> | 74,846 | +4,857 | HTML | [sfign/claude-code-best-practice](https://github.com/sfign/claude-code-best-practice) |
